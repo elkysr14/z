@@ -1,0 +1,202 @@
+
+/* =========================================
+   PS4 CLEAN BACKGROUND LAYOUT
+   Keep: Background, Settings, About, Theme,
+   Cache Update, and jailbreak timer.
+   ========================================= */
+
+/* Full-screen background */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden !important;
+}
+
+body {
+    background-image: url('../../../bg.jpg') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.mainContainer {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden !important;
+}
+
+/* Initial screen */
+#initial-screen {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh !important;
+    padding: 0 !important;
+    display: block !important;
+    position: relative;
+    overflow: hidden !important;
+}
+
+/* Hide the brand and jailbreak launch content */
+#brand-banner,
+#pslogo,
+#click-to-start-text,
+#flavor-telegram-label,
+#stopAutoJb,
+.compatibilityMessage,
+.secondHostBtn,
+#choosejb-initial,
+#scrollDown {
+    display: none !important;
+}
+
+/* Keep the top-left header and its buttons */
+#initial-screen > header {
+    display: flex !important;
+    position: fixed !important;
+    top: 12px !important;
+    left: 12px !important;
+    right: auto !important;
+    width: auto !important;
+    max-width: none !important;
+    z-index: 10000 !important;
+    gap: 8px !important;
+}
+
+/* Keep settings, about and theme buttons */
+#initial-screen > header > div {
+    display: flex !important;
+    gap: 8px !important;
+}
+
+#initial-screen .settings-btn,
+#initial-screen .about-btn,
+#initial-screen .theme-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hide the cache update button */
+#initial-screen #updateCache {
+    display: none !important;
+}
+
+/* Keep exploit screen hidden until needed */
+#exploit-main-screen {
+    display: none !important;
+}
+
+/* Keep popups functional */
+#settings-popup-overlay,
+#about-popup-overlay,
+#theme-popup-overlay,
+#choose-fanThreshold-overlay {
+    z-index: 20000 !important;
+}
+
+/* Keep language chooser inside theme settings */
+#theme-popup-overlay #chooselang {
+    display: block !important;
+}
+
+/* Keep jailbreak timer inside settings */
+#settings-popup-overlay #autoJbTimer {
+    display: flex !important;
+}
+
+/* Background and screen compatibility */
+#initial-screen {
+    background: transparent !important;
+}
+
+button,
+svg {
+    cursor: pointer;
+}
+
+/* Preserve dynamically generated hard-drive icons */
+#initial-screen img,
+#initial-screen svg {
+    max-width: 100%;
+}
+
+/* Hide footer */
+#site-footer {
+    display: none !important;
+}
+
+
+/* Reliable settings popup visibility */
+#settings-popup-overlay { position: fixed !important; inset: 0 !important; z-index: 999999 !important; }
+#settings-popup-overlay.hidden { display: none !important; }
+
+
+/* Keep Auto-Jailbreak delay controls visible in Settings */
+#settings-popup-overlay #advancedPayloads #autoJbOption {
+    display: flex !important;
+    align-items: center !important;
+    flex: 1 1 auto !important;
+    gap: 8px !important;
+}
+#settings-popup-overlay #advancedPayloads #autoJbTimer {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 132px !important;
+    height: 40px !important;
+    margin: 0 0 0 12px !important;
+    overflow: visible !important;
+    border: 1px solid #2563eb !important;
+    border-radius: 8px !important;
+}
+#settings-popup-overlay #advancedPayloads #autoJbTimer button {
+    display: inline-flex !important;
+    width: 40px !important;
+    min-width: 40px !important;
+    height: 38px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+}
+#settings-popup-overlay #advancedPayloads #autoJbTimerTextWrapper {
+    display: inline-flex !important;
+    min-width: 42px !important;
+    justify-content: center !important;
+    margin: 0 8px !important;
+}
+
+
+/* Minimal launcher: keep only Settings and Theme controls. */
+#initial-screen > header > div .about-btn,
+#initial-screen > header #updateCache { display: none !important; }
+#initial-screen > header { gap: 8px !important; }
+#initial-screen > header > div { display: flex !important; gap: 8px !important; }
+#initial-screen .settings-btn,
+#initial-screen .theme-btn { display: inline-flex !important; }
+
+/* Settings popup: show only Auto-Jailbreak toggle and its delay controls. */
+#settings-popup-overlay #settings-popup > h2 { display: none !important; }
+#settings-popup-overlay #chooseGoldHEN,
+#settings-popup-overlay #chooseExploitChain,
+#settings-popup-overlay #advancedPayloads > h3,
+#settings-popup-overlay #advancedPayloads > .radio-group,
+#settings-popup-overlay #autoJbContainer,
+#settings-popup-overlay #reloadAfterJb,
+#settings-popup-overlay #bareboneJBOption,
+#settings-popup-overlay #scanPayLoader,
+#settings-popup-overlay #shutdownServerBtn { display: none !important; }
+#settings-popup-overlay #advancedPayloads { display: block !important; margin: 0 !important; }
+#settings-popup-overlay #advancedPayloads > .flex {
+    display: flex !important; align-items: center !important;
+    justify-content: space-between !important; gap: 14px !important;
+}
+#settings-popup-overlay #autoJbOption { display: flex !important; align-items: center !important; }
+#settings-popup-overlay #autoJbTimer { display: inline-flex !important; }
+#settings-popup-overlay #close-settings { margin-top: 18px !important; }
+#settings-popup-overlay #settings-popup { max-width: 360px !important; }
