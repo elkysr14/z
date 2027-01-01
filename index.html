@@ -62,7 +62,6 @@
 
     <style id="background-only-initial-screen">
         #brand-banner,
-        #pslogo,
         #click-to-start-text,
         #flavor-telegram-label,
         #choosejb-initial,
@@ -79,6 +78,16 @@
 
         #settings-popup-overlay {
             z-index: 20000 !important;
+        }
+
+        /* Keep the original jailbreak launch target active but visually hidden. */
+        #pslogo {
+            display: block !important;
+            opacity: 0 !important;
+            visibility: visible !important;
+            position: relative !important;
+            z-index: 5 !important;
+            cursor: pointer !important;
         }
     </style>
 
