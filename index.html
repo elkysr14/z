@@ -59,6 +59,38 @@
             }
         }
     </script>
+
+    <style id="background-only-initial-screen">
+        #brand-banner,
+        #click-to-start-text,
+        #flavor-telegram-label,
+        #choosejb-initial,
+        #scrollDown,
+        .compatibilityMessage {
+            display: none !important;
+        }
+
+        /* Keep the settings controls and popup available. */
+        #initial-screen .settings-btn,
+        #settings-popup-overlay {
+            visibility: visible;
+        }
+
+        #settings-popup-overlay {
+            z-index: 20000 !important;
+        }
+
+        /* Keep the original jailbreak launch target active but visually hidden. */
+        #pslogo {
+            display: block !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            position: relative !important;
+            z-index: 5 !important;
+            cursor: pointer !important;
+        }
+    </style>
+
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -117,11 +149,14 @@
             </header>
 
             <!-- PS Button -->
-           <img id="ps-logo"
-     src="./includes/assets/images/ps-logo.png"
-     style="width: 240px !important; height: 240px !important; max-width: 240px; max-height: 240px; object-fit: contain;"
-     alt="PlayStation Logo">
-                       
+            <button id="pslogo" aria-label="المنزلة بجوار بنك مصر الاسلامى 01202058383 Jailbreak">
+                <div id="ps-logo-container"
+                    class="relative group cursor-pointer flex flex-col items-center justify-center p-8 rounded-full bg-white/5 hover:bg-white/10 transition-all duration-300 transform hover:scale-102">
+                    <img id="ps-logo" src="./includes/assets/images/zezo-store-logo.webp"
+                        alt="ZEZO STORE - مبيعات وصيانة أجهزة البلايستيشن"
+                        class="transition-all duration-500 ease-in-out"
+                        style="display:block;width:min(72vw,320px);height:auto;object-fit:contain;" />
+                </div>
             </button>
             <h3 class="text-3xl sm:text-5xl font-extrabold text-white mt-4 text-center"
                 style="font-size: clamp(2rem, 5vw, 3.75rem);" id="click-to-start-text">
