@@ -1,8 +1,10 @@
 CACHE MANIFEST
-# v5
+# v6
 # Generated on 2026-11-18
 
 CACHE:
+../../../bg.webp
+../../../includes/assets/images/zezo-store-logo.webp
 ../../../
 ../../../bg.jpg
 ../../../index.html

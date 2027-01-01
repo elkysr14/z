@@ -1,8 +1,10 @@
 CACHE MANIFEST
-# v5
+# v6
 # Generated on 2026-12-05.2
 
 CACHE:
+../../../bg.webp
+../../../includes/assets/images/zezo-store-logo.webp
 ../../../
 ../../../bg.jpg
 ../../../index.html
@@ -110,7 +112,7 @@ CACHE:
 ../../../src/kpatches/1102.bin
 ../../../src/kpatches/1150.bin
 ../../../src/slopkit/core.js
-../../../src/slopkit/core.js?v=10
+../../../src/slopkit/core.js
 ../../../src/slopkit/int64.js
 ../../../src/slopkit/mem.js
 ../../../src/slopkit/ps4_offsets.js

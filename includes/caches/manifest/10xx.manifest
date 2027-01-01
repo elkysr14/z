@@ -3,6 +3,8 @@ CACHE MANIFEST
 # Generated on 2026-12-05
 
 CACHE:
+../../../bg.webp
+../../../includes/assets/images/zezo-store-logo.webp
 ../../../
 ../../../bg.jpg
 ../../../index.html
@@ -108,7 +110,7 @@ CACHE:
 ../../../src/kpatches/1000.bin
 ../../../src/kpatches/1050.bin
 ../../../src/slopkit/core.js
-../../../src/slopkit/core.js?v=10
+../../../src/slopkit/core.js
 ../../../src/slopkit/int64.js
 ../../../src/slopkit/mem.js
 ../../../src/slopkit/ps4_offsets.js

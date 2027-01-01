@@ -1,8 +1,11 @@
 CACHE MANIFEST
-# v4
+# v6
 # Generated on 2026-11-21
 
 CACHE:
+../../../bg.jpg
+../../../bg.webp
+../../../includes/assets/images/zezo-store-logo.webp
 ../../../
 ../../../index.html
 ../../../exploit.html
